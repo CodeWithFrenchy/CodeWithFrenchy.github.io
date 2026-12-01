@@ -5,7 +5,7 @@ categories: [intelligence-artificielle, bonnes-pratiques]
 tags: [ia, github-copilot, gouvernance, finops, devex, adoption-ia, securite, productivite]
 ---
 
-> ⚠️ À RELIRE + valider le format du code
+> ⚠️ À RELIRE + valider le format du code + date
 
 ## Préambule
 

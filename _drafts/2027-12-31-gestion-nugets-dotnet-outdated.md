@@ -5,7 +5,7 @@ categories: [outil-developpement, bonnes-pratiques]
 tags: [dotnet, stryker-net, tests-mutation, tests-unitaires, xunit, couverture-code, qualite-code, ci-cd]
 ---
 
-> ⚠️ À RELIRE + valider le format du code
+> ⚠️ À RELIRE + valider le format du code + date
 
 ## Préambule
 

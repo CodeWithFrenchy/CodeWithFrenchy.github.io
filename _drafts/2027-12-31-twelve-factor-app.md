@@ -5,7 +5,7 @@ categories: [architecture, bonnes-pratiques]
 tags: [dotnet, azure, twelve-factor-app, cloud-native, devops, configuration, scalabilite, deploiement-continu]
 ---
 
-> ⚠️ À RELIRE + valider le format du code
+> ⚠️ À RELIRE + valider le format du code + date
 
 ## Préambule
 

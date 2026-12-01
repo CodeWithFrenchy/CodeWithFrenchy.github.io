@@ -5,7 +5,7 @@ categories: [outil-developpement, devops]
 tags: [dotnet, aspire, devex, developpement-local, orchestration, observabilite, conteneurs, cloud-native]
 ---
 
-> ⚠️ À RELIRE + valider le format du code
+> ⚠️ À RELIRE + valider le format du code + date
 
 ## Préambule
 

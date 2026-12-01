@@ -5,7 +5,7 @@ categories: [outil-developpement, bonnes-pratiques]
 tags: [dotnet, git, devex, structure-projet, documentation, editorconfig, ci-cd, conventions-codage, maintenabilite]
 ---
 
-> ⚠️ À RELIRE + valider le format du code
+> ⚠️ À RELIRE + valider le format du code + date
 
 ## Préambule
 

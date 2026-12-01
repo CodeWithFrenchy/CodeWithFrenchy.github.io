@@ -5,7 +5,7 @@ categories: [architecture, bonnes-pratiques]
 tags: [dotnet, csharp, cqrs, command, query, separation-responsabilites, conception-logicielle, maintenabilite]
 ---
 
-> ⚠️ À RELIRE + valider le format du code
+> ⚠️ À RELIRE + valider le format du code + date
 
 ## Préambule
 

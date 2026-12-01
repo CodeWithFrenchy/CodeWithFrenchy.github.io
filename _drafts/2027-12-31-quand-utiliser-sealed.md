@@ -5,7 +5,7 @@ categories: [dotnet, bonnes-pratiques]
 tags: [csharp, sealed, heritage, conception-logicielle, tests-unitaires, idisposable, maintenabilite]
 ---
 
-> ⚠️ À RELIRE + valider le format du code
+> ⚠️ À RELIRE + valider le format du code + date
 
 ## Préambule
 

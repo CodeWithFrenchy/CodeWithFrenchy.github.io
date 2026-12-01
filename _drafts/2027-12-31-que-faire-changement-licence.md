@@ -5,7 +5,7 @@ categories: [architecture, bonnes-pratiques]
 tags: [dotnet, open-source, licence-commerciale, gestion-dependances, migration, gouvernance, redis, fluentassertions, automapper, mediatr, masstransit]
 ---
 
-> ⚠️ À RELIRE + valider le format du code
+> ⚠️ À RELIRE + valider le format du code + date
 
 ## Préambule
 

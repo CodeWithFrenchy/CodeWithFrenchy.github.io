@@ -5,7 +5,7 @@ categories: [dotnet, outil-developpement]
 tags: [dotnet-11, aspnet-core, dataannotations, validation-asynchrone, validation-donnees, csharp, performance]
 ---
 
-> ⚠️ À RELIRE + valider le format du code
+> ⚠️ À RELIRE + valider le format du code + date
 
 ## Préambule
 

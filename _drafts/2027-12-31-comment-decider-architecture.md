@@ -5,7 +5,7 @@ categories: [architecture, bonnes-pratiques]
 tags: [dotnet, azure, monolithe-modulaire, microservices, architecture-evenementielle, cloud-native, systemes-distribues, prise-de-decision]
 ---
 
-> ⚠️ À RELIRE + valider le format du code
+> ⚠️ À RELIRE + valider le format du code + date
 
 ## Préambule
 
