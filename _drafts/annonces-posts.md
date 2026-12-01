@@ -31,6 +31,101 @@ Version Twitter :
 
 ## Annonces
 
+### Validation asynchrone avec DataAnnotations dans .NET 11
+
+Version Linkedin :
+
+---
+
+
+
+""
+
+---
+
+Version Twitter : 
+
+---
+
+
+
+---
+
+### Faut-il abstraire les mappings dans les tests unitaires
+
+Version Linkedin :
+
+---
+
+🧪 AutoMapper : pourquoi simuler vos mappings dans vos tests unitaires ?
+(English version available below)
+
+La présence d'une interface IMapper dans le constructeur d'un service justifie-t-elle sa simulation dans les tests unitaires ?
+
+À mon avis, non. Abstraire une dépendance et décider de la simuler sont deux décisions distinctes.
+
+Pour une transformation rapide, déterministe et sans effet de bord, je privilégie le véritable mapper. Simuler son résultat risque de masquer des erreurs dans le comportement de votre application.
+
+Dans mon nouvel article, je présente mes recommandations :
+
+• Valider globalement la configuration AutoMapper avec AssertConfigurationIsValid().
+• Conserver les véritables profils de mapping dans les tests.
+• Vérifier les valeurs produites par les transformations importantes.
+• Simuler les dépendances externes plutôt que les transformations en mémoire.
+• Compléter la couverture des projections ProjectTo avec des tests d'intégration.
+• Appliquer les mêmes principes à Mapperly et aux mappings manuels.
+
+La validation de configuration constitue également un mécanisme de rétroaction intéressant pour les agents IA qui modifient vos modèles et vos DTO.
+
+Une configuration valide ne garantit pas une transformation correcte. Vos tests doivent couvrir ces deux aspects.
+
+📖 Mon article : https://codewithfrenchy.com/posts/abstraire-mapping-tests-unitaires/
+
+------------------------------
+
+🧪 AutoMapper: Why mock your mappings in unit tests?
+
+Does having an IMapper interface in a service constructor justify mocking it in unit tests?
+
+In my opinion, no. Abstracting a dependency and deciding to mock it are two separate decisions.
+
+For fast, deterministic, side-effect-free transformations, I prefer keeping the real mapper. Mocking its output risks hiding errors in your application's behavior.
+
+In my latest article, I share my recommendations:
+
+• Validate the entire AutoMapper configuration with AssertConfigurationIsValid().
+• Keep real mapping profiles in your tests.
+• Verify the values produced by important transformations.
+• Mock external dependencies rather than in-memory transformations.
+• Complement ProjectTo coverage with integration tests.
+• Apply the same principles to Mapperly and manual mappings.
+
+Configuration validation also provides a useful feedback mechanism for AI agents modifying your models and DTOs.
+
+A valid configuration does not guarantee a correct transformation. Your tests should cover both aspects.
+
+📖 My article : https://codewithfrenchy.com/posts/abstraire-mapping-tests-unitaires/
+
+#CodeWithFrenchy #DotNet #CSharp #AutoMapper #Mapperly #UnitTesting #XUnit #SoftwareTesting #SoftwareArchitecture #BestPractices #AIAgents
+
+"2026-11-30-Abstraire les mappings en tests unitaires.png"
+
+---
+
+Version Twitter : 
+
+---
+
+🧪 Pourquoi simuler AutoMapper dans vos tests unitaires ?
+
+Privilégiez le vrai mapper, validez sa configuration et vérifiez les transformations. Une configuration valide ne garantit pas un mapping correct.
+
+📖 https://codewithfrenchy.com/posts/abstraire-mapping-tests-unitaires/
+
+#CodeWithFrenchy #DotNet #AutoMapper
+
+---
+
 ### Ce que les .NET Conf Community Days 2026 nous apprennent
 
 Version Linkedin :
