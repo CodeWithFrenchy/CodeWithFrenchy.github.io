@@ -5,6 +5,8 @@ categories: [dotnet, outil-developpement]
 tags: [dotnet-11, aspnet-core, dataannotations, validation-asynchrone, validation-donnees, csharp, performance]
 ---
 
+> 💡 Cet article marque le dernier de l’année 2026 : je prends maintenant un congé bien mérité pour la période des fêtes et je vous invite à en faire autant. On se retrouve le 11 janvier prochain pour le prochain article.
+
 ## Préambule
 
 Les DataAnnotations permettent d'exprimer simplement des règles de validation sur nos modèles. Une propriété obligatoire, une longueur maximale ou un format de courriel se décrivent avec quelques attributs bien connus.
