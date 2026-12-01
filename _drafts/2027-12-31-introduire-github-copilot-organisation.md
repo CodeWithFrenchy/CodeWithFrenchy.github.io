@@ -1,6 +1,6 @@
 ---
 title: "Introduire GitHub Copilot dans une organisation : du pilote à l’adoption durable"
-date: 2027-12-31 19:00:00 -0400
+date: 2025-12-31 19:00:00 -0400
 categories: [intelligence-artificielle, bonnes-pratiques]
 tags: [ia, github-copilot, gouvernance, finops, devex, adoption-ia, securite, productivite]
 ---
